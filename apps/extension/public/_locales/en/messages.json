@@ -1,0 +1,63 @@
+{
+  "extName": {
+    "message": "SJr Short - URL Shortener & QR Code Maker",
+    "description": "Extension name shown in browser toolbar and store listings."
+  },
+  "extDescription": {
+    "message": "One-click URL shortener & QR code generator. Create custom short links, use branded domains, and manage workspace URLs fast.",
+    "description": "Short description shown in browser store listings."
+  },
+  "actionTitle": {
+    "message": "Shorten current page with SJr Short",
+    "description": "Tooltip shown when hovering the toolbar icon."
+  },
+  "cmdShortenTab": {
+    "message": "Shorten the active tab and copy to clipboard",
+    "description": "Keyboard shortcut description."
+  },
+  "menuShortenLink": {
+    "message": "Shorten this link",
+    "description": "Context menu item on hyperlinks."
+  },
+  "menuShortenPage": {
+    "message": "Shorten this page",
+    "description": "Context menu item on web pages."
+  },
+  "menuShortenSelection": {
+    "message": "Shorten selected text as URL",
+    "description": "Context menu item on highlighted text."
+  },
+  "connectCta": {
+    "message": "Connect SJr Short account",
+    "description": "Primary CTA button when not signed in."
+  },
+  "reconnectCta": {
+    "message": "Session expired — reconnect",
+    "description": "CTA shown when API returns 401."
+  },
+  "shortenButton": {
+    "message": "Shorten",
+    "description": "Submit button to shorten URL."
+  },
+  "copyButton": {
+    "message": "Copy",
+    "description": "Button to copy short URL."
+  },
+  "copiedLabel": {
+    "message": "Copied!",
+    "description": "Feedback shown after copying."
+  },
+  "useExistingButton": {
+    "message": "Use existing short link",
+    "description": "Button shown when URL was already shortened."
+  },
+  "notifTitleSuccess": {
+    "message": "Short link ready & copied",
+    "description": "Notification title after quick shorten."
+  },
+  "notifTitleError": {
+    "message": "Could not shorten link",
+    "description": "Notification title when quick shorten fails."
+  }
+}
+

@@ -1,0 +1,38 @@
+{
+  "name": "@sjr-short/extension",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "icons": "node ./scripts/generate-icons.mjs",
+    "build:chrome": "wxt build -b chrome",
+    "build:edge": "wxt build -b edge",
+    "build:firefox": "wxt build -b firefox",
+    "build": "pnpm run build:chrome && pnpm run build:edge && pnpm run build:firefox",
+    "zip:chrome": "wxt zip -b chrome",
+    "zip:edge": "wxt zip -b edge",
+    "zip:firefox": "wxt zip -b firefox",
+    "zip": "pnpm run zip:chrome && pnpm run zip:edge && pnpm run zip:firefox",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@sjr-short/shared": "^0.1.0",
+    "lucide-react": "^1.85.0",
+    "qr-code-styling": "^1.9.2",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@wxt-dev/module-react": "^1.2.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}
