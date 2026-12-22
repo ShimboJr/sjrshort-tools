@@ -35,11 +35,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ShimboJr/sjrshort-mcp.git"
+    "url": "git+https://github.com/ShimboJr/sjrshort-tools.git",
+    "directory": "packages/mcp"
   },
   "homepage": "https://sjrshort.com/docs/mcp",
   "bugs": {
-    "url": "https://github.com/ShimboJr/sjrshort-mcp/issues"
+    "url": "https://github.com/ShimboJr/sjrshort-tools/issues"
   },
   "scripts": {
     "build": "node scripts/build.mjs && tsc --project tsconfig.build.json --emitDeclarationOnly",

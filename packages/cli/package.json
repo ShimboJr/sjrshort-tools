@@ -1,51 +1,60 @@
-﻿{
-    "name":  "sjrshort",
-    "version":  "0.1.1",
-    "description":  "Official CI-friendly CLI for SJr Short â€” shorten URLs, bulk-create from stdin, inspect analytics, and generate SVG/PNG QR codes.",
-    "license":  "MIT",
-    "type":  "module",
-    "engines":  {
-                    "node":  "\u003e=20.0.0"
-                },
-    "bin":  {
-                "sjrshort":  "./dist/cli.js"
-            },
-    "main":  "./dist/index.js",
-    "types":  "./dist/index.d.ts",
-    "exports":  {
-                    ".":  {
-                              "types":  "./dist/index.d.ts",
-                              "import":  "./dist/index.js"
-                          }
-                },
-    "files":  [
-                  "dist/cli.js",
-                  "dist/index.js",
-                  "dist/index.d.ts",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "keywords":  [
-                     "sjrshort",
-                     "url-shortener",
-                     "cli",
-                     "qr-code",
-                     "short-link"
-                 ],
-    "scripts":  {
-                    "build":  "node scripts/build.mjs \u0026\u0026 tsc --project tsconfig.build.json --emitDeclarationOnly",
-                    "typecheck":  "tsc --noEmit",
-                    "test":  "vitest run"
-                },
-    "dependencies":  {
-                         "@sjrshort/api-client":  "^0.1.0",
-                         "qrcode":  "^1.5.4"
-                     },
-    "devDependencies":  {
-                            "@types/node":  "^20",
-                            "@types/qrcode":  "^1.5.5",
-                            "esbuild":  "^0.28.2",
-                            "typescript":  "^5",
-                            "vitest":  "^5.1.2"
-                        }
+{
+  "name": "sjrshort",
+  "version": "0.1.1",
+  "description": "Official CI-friendly CLI for SJr Short — shorten URLs, bulk-create from stdin, inspect analytics, and generate SVG/PNG QR codes.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "sjrshort": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/cli.js",
+    "dist/index.js",
+    "dist/index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "sjrshort",
+    "url-shortener",
+    "cli",
+    "qr-code",
+    "short-link"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs && tsc --project tsconfig.build.json --emitDeclarationOnly",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@sjrshort/api-client": "^0.1.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.5",
+    "esbuild": "^0.28.2",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShimboJr/sjrshort-tools.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://sjrshort.com/docs/developers",
+  "bugs": {
+    "url": "https://github.com/ShimboJr/sjrshort-tools/issues"
+  }
 }

@@ -1,40 +1,49 @@
-﻿{
-    "name":  "@sjrshort/api-client",
-    "version":  "0.1.1",
-    "description":  "Shared typed HTTP API client for SJr Short (used by @sjrshort/mcp, @sjrshort/cli, and the GitHub Action).",
-    "license":  "MIT",
-    "type":  "module",
-    "engines":  {
-                    "node":  "\u003e=20.0.0"
-                },
-    "main":  "./dist/index.js",
-    "types":  "./dist/index.d.ts",
-    "exports":  {
-                    ".":  {
-                              "types":  "./dist/index.d.ts",
-                              "import":  "./dist/index.js"
-                          }
-                },
-    "files":  [
-                  "dist",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "keywords":  [
-                     "sjrshort",
-                     "url-shortener",
-                     "api-client",
-                     "sdk"
-                 ],
-    "scripts":  {
-                    "build":  "node scripts/build.mjs \u0026\u0026 tsc --project tsconfig.build.json --emitDeclarationOnly",
-                    "typecheck":  "tsc --noEmit",
-                    "test":  "vitest run"
-                },
-    "devDependencies":  {
-                            "@types/node":  "^20",
-                            "esbuild":  "^0.28.2",
-                            "typescript":  "^5",
-                            "vitest":  "^5.1.2"
-                        }
+{
+  "name": "@sjrshort/api-client",
+  "version": "0.1.1",
+  "description": "Shared typed HTTP API client for SJr Short (used by @sjrshort/mcp, @sjrshort/cli, and the GitHub Action).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "sjrshort",
+    "url-shortener",
+    "api-client",
+    "sdk"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs && tsc --project tsconfig.build.json --emitDeclarationOnly",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "esbuild": "^0.28.2",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShimboJr/sjrshort-tools.git",
+    "directory": "packages/api-client"
+  },
+  "homepage": "https://sjrshort.com/docs/developers",
+  "bugs": {
+    "url": "https://github.com/ShimboJr/sjrshort-tools/issues"
+  }
 }
