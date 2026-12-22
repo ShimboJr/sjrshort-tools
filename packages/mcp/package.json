@@ -1,6 +1,6 @@
 {
   "name": "@sjrshort/mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official local Model Context Protocol (MCP) server for SJr Short — search, shorten, update, and analyze links from AI assistants via stdio.",
   "license": "MIT",
   "type": "module",
