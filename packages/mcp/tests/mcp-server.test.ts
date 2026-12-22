@@ -13,6 +13,7 @@ import {
   UNTRUSTED_DATA_START,
   validateBaseUrl,
 } from "../src/index.js";
+import { CLIENT_HEADER, USER_AGENT } from "../src/version.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CLI_PATH = path.resolve(__dirname, "..", "dist", "cli.js");
@@ -447,8 +448,8 @@ describe("P27 — Local MCP Server (@sjrshort/mcp)", () => {
       // Verify startup GET /api/v1/me sent User-Agent and X-SJR-Client
       const meReq = mock.state.requests.find((r) => r.path === "/api/v1/me");
       expect(meReq).toBeDefined();
-      expect(meReq?.headers["user-agent"]).toBe("sjrshort-mcp/0.1.0");
-      expect(meReq?.headers["x-sjr-client"]).toBe("mcp/0.1.0");
+      expect(meReq?.headers["user-agent"]).toBe(USER_AGENT);
+      expect(meReq?.headers["x-sjr-client"]).toBe(CLIENT_HEADER);
 
       // Tool discovery (standard mode: 6 read + 4 write = 10 tools, 0 destructive)
       const listed = await conn.client.listTools();

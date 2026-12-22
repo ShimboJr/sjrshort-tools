@@ -6,6 +6,9 @@ import * as esbuild from "esbuild";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const pkgRoot = path.resolve(__dirname, "..");
 const distDir = path.join(pkgRoot, "dist");
+const pkgJson = JSON.parse(
+  fs.readFileSync(path.join(pkgRoot, "package.json"), "utf8"),
+);
 
 fs.rmSync(distDir, { recursive: true, force: true });
 fs.mkdirSync(distDir, { recursive: true });
@@ -19,6 +22,9 @@ const sharedConfig = {
   target: "node20",
   format: "esm",
   external: ["qrcode"],
+  define: {
+    __SJR_PKG_VERSION__: JSON.stringify(pkgJson.version ?? "0.1.0"),
+  },
   sourcemap: false,
   minify: false,
   logLevel: "info",
