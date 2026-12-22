@@ -1,6 +1,6 @@
 {
   "name": "sjrshort",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official CI-friendly CLI for SJr Short — shorten URLs, bulk-create from stdin, inspect analytics, and generate SVG/PNG QR codes.",
   "license": "MIT",
   "type": "module",
