@@ -7,10 +7,25 @@ Fast, CI-friendly command-line tool for [SJr Short](https://sjrshort.com). Short
 
 ## Quickstart
 
+**macOS / Linux (Bash / Zsh):**
 ```bash
 export SJR_API_KEY="sjr_live_..."
-npx sjrshort https://example.com/release-notes
+npx -y sjrshort https://example.com/release-notes
 ```
+
+**Windows (PowerShell):**
+```powershell
+$env:SJR_API_KEY = "sjr_live_..."
+npx -y sjrshort https://example.com/release-notes
+```
+
+**Windows (Command Prompt / CMD):**
+```cmd
+set SJR_API_KEY=sjr_live_...
+npx -y sjrshort https://example.com/release-notes
+```
+
+Or install globally: `npm install -g sjrshort`
 
 ### Authentication
 
@@ -20,7 +35,11 @@ Anonymous creation is **not supported** by the CLI (it requires browser Cloudfla
 2. `SJR_API_KEY` environment variable *(recommended for CI/CD)*
 3. Local config file (`0600` owner-only permissions):
    ```bash
+   # macOS / Linux
    SJR_API_KEY="sjr_live_..." sjrshort auth set
+
+   # Windows PowerShell
+   $env:SJR_API_KEY = "sjr_live_..."; sjrshort auth set
    ```
 
 *(Interactive OAuth `login` is not yet available.)*
